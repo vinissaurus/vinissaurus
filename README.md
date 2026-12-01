@@ -38,6 +38,7 @@ This GitHub is my creative sandbox for studies and personal experiments. I enjoy
 |---|---|
 | [**LED_Bar_Arduino**](https://github.com/vinissaurus/LED_Bar_Arduino) | Arduino controller that dims an LED strip |
 | [**Arduino_PushbuttonPWM**](https://github.com/vinissaurus/Arduino_PushbuttonPWM) | Fan controller that uses an Arduino Nano to set the power of a PWM fan |
+| [**WeatherStaion**](https://github.com/vinissaurus/WeatherStation) | Dashboard style app that plots temperature and humidity readings of an ESP32 board with a DHT22 sensor |
 
 ### 🧰 Toolbox
 
@@ -51,6 +52,6 @@ This GitHub is my creative sandbox for studies and personal experiments. I enjoy
 ---
 
 > Hopefully I'll understand my own code and turn the faulty ones into useful stuff,
-> if I don't get too bored of it to the point of letting it go.
+> if I don't get too bored of it to the point of letting it go forever.
 
 <p align="right"><b><i>— Vinícius</i></b></p>
